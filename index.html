@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Carbon Footprint Calculator 🌍</h1>
+
+<div class="container">
+
+<label>Electricity used per month (kWh)</label>
+<input type="number" id="electricity" placeholder="Enter value">
+
+<label>Car travel per month (km)</label>
+<input type="number" id="car" placeholder="Enter value">
+
+<label>Flights per year</label>
+<input type="number" id="flight" placeholder="Enter value">
+
+<label>Meat meals per week</label>
+<input type="number" id="meat" placeholder="Enter value">
+
+<button onclick="calculate()">Calculate Footprint</button>
+
+<h2 id="result"></h2>
+<p id="impact"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
